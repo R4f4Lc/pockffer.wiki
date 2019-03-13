@@ -6,7 +6,7 @@ Aplicación hecha en Python 3 que sincroniza tu cuenta de Pocket con Buffer.
 Coge los articulos agregados a Pocket con una etiqueta en concreto(por defecto"publicar") y los manda a Buffer para que se publiquen en tus redes sociales y en Pocket se cambia la etiqueta(por defecto "publicado") y se archiva. 
 
 ### Wiki
-Bienvenido a la Wiki, sigue los pasos para la correcta instalación y configuración de **PockFF3r**.
+Bienvenido a la Wiki, sigue los pasos para la correcta **instalación** y **configuración** de **PockFF3r**.
 
 ![img](https://i.imgur.com/VuhytfC.png)
 
